@@ -1,0 +1,27 @@
+﻿  Challenge_10.cpp
+C:\Users\anton\Documents\Visual Studio 2022\Progetti\DBlas\DAESCipherFile.h(10,8): warning C4250: 'blas::cryptography::cipher::DAESCipherFile': eredita 'blas::cryptography::cipher::DAES::blas::cryptography::cipher::DAES::initialize' tramite dominanza
+  (compilazione del file di origine 'Challenge_10.cpp')
+      C:\Users\anton\Documents\Visual Studio 2022\Progetti\DBlas\DAESCipher.h(225,16):
+      vedere la dichiarazione di 'blas::cryptography::cipher::DAES::initialize'
+  
+C:\Users\anton\Documents\Visual Studio 2022\Progetti\DBlas\DAESCipherFile.h(10,8): warning C4250: 'blas::cryptography::cipher::DAESCipherFile': eredita 'blas::cryptography::cipher::DAES::blas::cryptography::cipher::DAES::set_key' tramite dominanza
+  (compilazione del file di origine 'Challenge_10.cpp')
+      C:\Users\anton\Documents\Visual Studio 2022\Progetti\DBlas\DAESCipher.h(221,16):
+      vedere la dichiarazione di 'blas::cryptography::cipher::DAES::set_key'
+  
+C:\Users\anton\Documents\Visual Studio 2022\Progetti\DBlas\DAESCipherFile.h(10,8): warning C4250: 'blas::cryptography::cipher::DAESCipherFile': eredita 'blas::cryptography::cipher::DAES::blas::cryptography::cipher::DAES::zeroize' tramite dominanza
+  (compilazione del file di origine 'Challenge_10.cpp')
+      C:\Users\anton\Documents\Visual Studio 2022\Progetti\DBlas\DAESCipher.h(234,16):
+      vedere la dichiarazione di 'blas::cryptography::cipher::DAES::zeroize'
+  
+C:\Users\anton\Documents\Visual Studio 2022\Progetti\DBlas\DAESCipherFile.h(10,8): warning C4250: 'blas::cryptography::cipher::DAESCipherFile': eredita 'blas::cryptography::cipher::DAES::blas::cryptography::cipher::DAES::set_input' tramite dominanza
+  (compilazione del file di origine 'Challenge_10.cpp')
+      C:\Users\anton\Documents\Visual Studio 2022\Progetti\DBlas\DAESCipher.h(230,16):
+      vedere la dichiarazione di 'blas::cryptography::cipher::DAES::set_input'
+  
+C:\Users\anton\Documents\Visual Studio 2022\Progetti\DBlas\DAESCipherFile.h(10,8): warning C4250: 'blas::cryptography::cipher::DAESCipherFile': eredita 'blas::cryptography::cipher::DAES::blas::cryptography::cipher::DAES::set_output' tramite dominanza
+  (compilazione del file di origine 'Challenge_10.cpp')
+      C:\Users\anton\Documents\Visual Studio 2022\Progetti\DBlas\DAESCipher.h(231,16):
+      vedere la dichiarazione di 'blas::cryptography::cipher::DAES::set_output'
+  
+  Challenge_10.vcxproj -> C:\Users\anton\Documents\Visual Studio 2022\Progetti\Cryptopals\Set_02\x64\Debug\Challenge_10.exe
